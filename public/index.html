@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>FindBack</title>
+<link rel="stylesheet" href="/style.css"></head><body>
+<h1>FindBack</h1><p>Lost something, or found it? Make a poster in one step.</p>
+<details><summary>Add a post</summary><div class="row">
+<select id="kind"><option>Lost</option><option>Found</option></select>
+<input id="item" placeholder="Item, e.g. black wallet" maxlength="30">
+<input id="place" placeholder="Where" maxlength="40">
+<input id="contact" placeholder="Contact (shown publicly)" maxlength="40">
+<input id="file" type="file" accept="image/*">
+<label><input id="hide" type="checkbox" checked> Hide faces</label>
+<input id="password" type="password" placeholder="App password">
+<button id="post">Publish post</button></div></details>
+<div class="row"><input id="search" type="search" placeholder="Search item or place">
+<select id="filter"><option value="">All posts</option><option>Lost</option><option>Found</option><option>returned</option></select>
+<button id="refresh">Refresh</button></div>
+<p id="status" role="status"></p><main id="posts"></main>
+<script src="/app.js"></script></body></html>
